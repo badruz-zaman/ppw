@@ -17,3 +17,9 @@ __pycache__/
 # Temporary / OS files
 .DS_Store
 Thumbs.db
+
+# Tugas SLR Cache, PDF besar, & Folder Upload GDrive
+tugas/**/cache/
+tugas/240411100140_BadruzZamanAshSholih_TugasPPW/
+tugas/**/*.pdf
+citation_bibliographic/
